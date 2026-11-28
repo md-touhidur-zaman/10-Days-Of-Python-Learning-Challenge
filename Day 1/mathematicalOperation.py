@@ -1,6 +1,6 @@
 print(123+456) #add
 
-print(123-456)  #subtraction
+print(123-456) #subtraction
 
 print(123*456) #multiplication
 
